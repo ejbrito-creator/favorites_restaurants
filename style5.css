@@ -1,0 +1,113 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            border-bottom: 1px solid #333;
+        }
+        
+        h1 {
+            color: #bb86fc;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #03dac6;
+            margin: 20px 0 15px;
+            border-left: 4px solid #03dac6;
+            padding-left: 10px;
+        }
+        
+        h3 {
+            color: #bb86fc;
+            margin: 15px 0 10px;
+        }
+        
+        .restaurantes {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .restaurante {
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .restaurante:hover {
+            transform: translateY(-5px);
+        }
+        
+        .restaurante img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .restaurante-info {
+            padding: 20px;
+        }
+        
+        .restaurante-info p {
+            margin-bottom: 15px;
+        }
+        
+        .ubicacion {
+            color: #03dac6;
+            font-style: italic;
+            margin-bottom: 12px;
+        }
+        
+        .menu {
+            background-color: #2d2d2d;
+            padding: 12px 15px;
+            border-radius: 5px;
+            border-left: 4px solid #bb86fc;
+            margin-top: 15px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            border-top: 1px solid #333;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .restaurantes {
+                grid-template-columns: 1fr;
+            }
+            
+            .restaurante img {
+                height: 220px;
+            }
+        }
+    
